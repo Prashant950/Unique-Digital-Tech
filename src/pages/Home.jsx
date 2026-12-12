@@ -12,6 +12,7 @@ import {
 import Button from '../components/ui/Button';
 import SectionHeading from '../components/ui/SectionHeading';
 import MetricsStrip from '../components/sections/MetricsStrip';
+import ClientLogos from '../components/sections/ClientLogos';
 import ServiceGrid from '../components/sections/ServiceGrid';
 import FeatureCards from '../components/sections/FeatureCards';
 import TechStack from '../components/sections/TechStack';
@@ -387,6 +388,9 @@ export default function Home() {
           </SectionReveal>
         </div>
       </section>
+
+      {/* Client Portfolio & Brands We've Worked With - Running Logo Marquee */}
+      <ClientLogos />
 
       {/* Modern Engineering Over Legacy Bottlenecks */}
       <section className="section">

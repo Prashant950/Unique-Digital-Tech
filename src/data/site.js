@@ -767,18 +767,17 @@ export const services = [
   {
     slug: 'whatsapp-cloud-api-automation',
     icon: 'whatsapp',
-    title: 'WhatsApp Cloud API & Business Automation',
+    title: 'WhatsApp Cloud API & Automation',
     tagline: 'Automate Conversations. Simplify Workflows. Improve Customer Engagement.',
-    short: 'We help businesses streamline customer communication through WhatsApp Business Platform integrations, automated messaging, and intelligent workflows that make customer interactions faster and more efficient.',
+    short: 'We help businesses streamline customer communication through WhatsApp Business Platfcccorm integrations, automated messaging, and intelligent workflows that make customer interactions faster and more efficient.',
     description: 'We help businesses streamline customer communication through WhatsApp Business Platform integrations, automated messaging, and intelligent workflows that make customer interactions faster and more efficient. Using the official Meta WhatsApp Business Cloud API, we deploy 24/7 AI chatbots, automated order notifications, instant lead follow-ups, and CRM synchronization with zero risk of phone number bans.',
     capabilities: [
       'WhatsApp Business Cloud API Integration',
       'Automated WhatsApp Messaging',
-      'Chatbot Development',
+      'Chatbot Development & Automation',
       'Automated Customer Notifications',
       'WhatsApp CRM Integration',
       'Lead Capture & Follow-up Automation',
-      'Workflow Automation',
     ],
     metrics: [
       { value: '98%', label: 'WhatsApp Message Open Rate' },

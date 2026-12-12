@@ -158,12 +158,20 @@
   animation: marqueeRight 52s linear infinite;
 }
 
+.animate-clients-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeft 56s linear infinite;
+}
+
 .animate-marquee-left:hover,
 .animate-marquee-right:hover,
 .animate-reviews-marquee-left:hover,
 .animate-reviews-marquee-right:hover,
+.animate-clients-marquee:hover,
 .pause-marquee:hover .animate-reviews-marquee-left,
-.pause-marquee:hover .animate-reviews-marquee-right {
+.pause-marquee:hover .animate-reviews-marquee-right,
+.pause-marquee:hover .animate-clients-marquee {
   animation-play-state: paused;
 }
 
