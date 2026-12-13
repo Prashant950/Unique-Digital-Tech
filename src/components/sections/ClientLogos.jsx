@@ -8,7 +8,7 @@ const clientProjects = [
     logo: '/clients/novora.png',
     url: 'https://novoraretail.in/',
     stageBg: 'bg-white',
-    imgClass: 'max-h-20 sm:max-h-24 w-auto object-contain',
+    imgClass: 'max-h-12 sm:max-h-14 w-auto object-contain',
     accent: 'from-amber-400/30 via-sky-400/20 to-transparent',
     badge: 'Live Website',
   },
@@ -18,7 +18,7 @@ const clientProjects = [
     logo: '/clients/real-estate-square.jpg',
     url: 'https://realestatesquare.vercel.app/',
     stageBg: 'bg-[#fcf6ee]',
-    imgClass: 'h-full w-auto object-contain',
+    imgClass: 'max-h-14 sm:max-h-16 w-auto object-contain',
     accent: 'from-amber-500/30 via-yellow-400/20 to-transparent',
     badge: 'Live Website',
   },
@@ -28,7 +28,7 @@ const clientProjects = [
     logo: '/clients/aa-design-construction.jpg',
     url: 'https://aadesignconstruction.vercel.app/',
     stageBg: 'bg-[#2b1a14]',
-    imgClass: 'w-full h-full object-contain',
+    imgClass: 'max-h-14 sm:max-h-16 w-full object-contain',
     accent: 'from-amber-400/30 via-orange-400/20 to-transparent',
     badge: 'Live Website',
   },
@@ -39,7 +39,7 @@ const clientProjects = [
     url: 'https://wolftrader100.com/',
     stageBg: 'bg-[#1a1f3d]',
     stageBgImage: '/clients/wolftrader100-bg.png',
-    imgClass: 'h-full w-auto object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.55)]',
+    imgClass: 'max-h-14 sm:max-h-16 w-auto object-contain drop-shadow-[0_6px_16px_rgba(0,0,0,0.55)]',
     accent: 'from-amber-400/50 via-orange-500/35 to-indigo-400/20',
     badge: 'Live Website',
   },
@@ -49,7 +49,7 @@ const clientProjects = [
     logo: '/clients/haider-tourism.png',
     url: 'https://www.haidertourism.com/en',
     stageBg: 'bg-white',
-    imgClass: 'max-h-20 sm:max-h-24 w-auto object-contain',
+    imgClass: 'max-h-12 sm:max-h-14 w-auto object-contain',
     accent: 'from-rose-500/30 via-sky-500/25 to-emerald-500/25',
     badge: 'Live Website',
   },
@@ -59,7 +59,7 @@ const clientProjects = [
     logo: '/clients/aiv-atelier.png',
     url: 'https://aivatelier.in/',
     stageBg: 'bg-white',
-    imgClass: 'max-h-16 sm:max-h-20 w-auto object-contain',
+    imgClass: 'max-h-9 sm:max-h-11 w-auto object-contain',
     accent: 'from-slate-300/40 via-brand-400/25 to-transparent',
     badge: 'Live Website',
   },
@@ -69,7 +69,7 @@ const clientProjects = [
     logo: '/clients/acharya-rekhaa.jpg',
     url: null,
     stageBg: 'bg-[#5e0409]',
-    imgClass: 'w-full h-full object-contain',
+    imgClass: 'max-h-14 sm:max-h-16 w-full object-contain',
     accent: 'from-rose-500/30 via-amber-400/20 to-transparent',
     badge: 'Featured Work',
   },
@@ -77,7 +77,7 @@ const clientProjects = [
 
 function ClientLogoCard({ client }) {
   const inner = (
-    <div className="group/card relative flex h-full w-[265px] sm:w-[305px] shrink-0 flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-ink-900/95 to-ink-950/95 p-3.5 sm:p-4 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-400/60 hover:shadow-[0_14px_38px_rgba(14,165,233,0.28)]">
+    <div className="group/card relative flex h-full w-[225px] sm:w-[250px] shrink-0 flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-ink-900/95 to-ink-950/95 p-3 sm:p-3.5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-400/60 hover:shadow-[0_14px_38px_rgba(14,165,233,0.28)]">
       {/* Subtle Top Hover Gradient Line */}
       <div
         className={`pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${client.accent} opacity-40 transition-opacity duration-300 group-hover/card:opacity-100`}
@@ -85,8 +85,8 @@ function ClientLogoCard({ client }) {
 
       {/* Curated Logo Stage matching each brand's native palette */}
       <div
-        className={`relative flex h-28 sm:h-32 w-full items-center justify-center overflow-hidden rounded-xl ${client.stageBg} ${
-          client.stageBgImage ? 'p-2 sm:p-2.5' : 'p-3'
+        className={`relative flex h-20 sm:h-24 w-full items-center justify-center overflow-hidden rounded-xl ${client.stageBg} ${
+          client.stageBgImage ? 'p-2 sm:p-2.5' : 'p-3 sm:p-3.5'
         } shadow-inner ring-1 ring-white/10 transition-transform duration-300 group-hover/card:scale-[1.015]`}
       >
         {client.stageBgImage && (
@@ -107,19 +107,19 @@ function ClientLogoCard({ client }) {
         />
 
         {client.url && (
-          <span className="pointer-events-none absolute right-2 top-2 z-20 inline-flex h-7 w-7 items-center justify-center rounded-lg bg-ink-950/80 text-white opacity-0 shadow-md backdrop-blur-md transition-all duration-300 group-hover/card:opacity-100 border border-white/15">
-            <ExternalLink className="h-3.5 w-3.5 text-brand-300" />
+          <span className="pointer-events-none absolute right-2 top-2 z-20 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-ink-950/80 text-white opacity-0 shadow-md backdrop-blur-md transition-all duration-300 group-hover/card:opacity-100 border border-white/15">
+            <ExternalLink className="h-3 w-3 text-brand-300" />
           </span>
         )}
       </div>
 
       {/* Card Footer Meta */}
-      <div className="mt-3.5 flex items-center justify-between gap-2 px-0.5">
+      <div className="mt-3 flex items-center justify-between gap-2 px-0.5">
         <div className="min-w-0">
-          <h3 className="truncate text-sm font-bold text-white transition-colors group-hover/card:text-brand-300">
+          <h3 className="truncate text-xs sm:text-[13px] font-bold text-white transition-colors group-hover/card:text-brand-300">
             {client.name}
           </h3>
-          <p className="truncate text-[11px] font-medium text-slate-400">
+          <p className="truncate text-[10.5px] font-medium text-slate-400">
             {client.tagline}
           </p>
         </div>
@@ -195,18 +195,8 @@ export default function ClientLogos() {
         </SectionReveal>
       </div>
 
-      {/* Infinite Smooth Scrolling Logo Marquee (Pauses on Hover) */}
+      {/* Infinite Smooth Scrolling Logo Marquee (Pauses on Hover, Full Clear View) */}
       <div className="relative pause-marquee mt-2">
-        {/* Left & Right Cinematic Edge Fade Masks */}
-        <div
-          className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 sm:w-28 bg-gradient-to-r from-ink-950 via-ink-950/80 to-transparent"
-          aria-hidden="true"
-        />
-        <div
-          className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 sm:w-28 bg-gradient-to-l from-ink-950 via-ink-950/80 to-transparent"
-          aria-hidden="true"
-        />
-
         <div className="flex overflow-hidden py-3">
           <div className="animate-clients-marquee flex gap-5 sm:gap-6 px-3">
             {marqueeTrack.map((client, idx) => (

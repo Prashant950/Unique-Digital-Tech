@@ -81,7 +81,7 @@ export default function Testimonials() {
   });
 
   return (
-    <section className="section relative overflow-hidden bg-gradient-to-b from-ink-950 via-ink-900 to-ink-950 py-10 sm:py-14 border-t border-white/5" id="testimonials">
+    <section className="section relative overflow-hidden bg-gradient-to-b from-ink-950 via-ink-900 to-ink-950 py-10 sm:py-14 border-y border-white/5" id="testimonials">
       {/* Background Ambient Lighting */}
       <div className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 h-80 w-[36rem] rounded-full bg-brand-500/10 blur-3xl" aria-hidden="true" />
 
